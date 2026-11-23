@@ -441,6 +441,7 @@ header .menu-mobile.abrir{
     background-image: 
     linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)),
     url("../img/card-img/quarto-princesa-fundo.png");
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 
 .card-teste {
@@ -453,18 +454,22 @@ header .menu-mobile.abrir{
     background-image: 
     linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)),
     url("../img/card-img/suite-master-fundo.png");
+    box-shadow: 3px 3px 3px #E8BB7B;
+
 }
 
 .card-7 {
     background-image:
     linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)),
     url("../img/card-img/cozinha-planejada.png");
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 
 .card-8 {
     background-image: 
     linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)),
     url("../img/card-img/paine-tv.png");
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 .card-title{
     font-family: "Play Disfir", serif;
@@ -654,12 +659,13 @@ h5.back-shadow {
 }
 .back-quarto-princesa{
     width: 100%;
-    height: 200px;
+    height: 100%;
     background-image: linear-gradient(#0000004d, #0000004d), 
     url(../img/card-img/quarto-princesa-fundo.png);
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: 100%, 100%;    
+    background-position: 100%, 100%;
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 .back-suite-master{
     width: 100%;
@@ -669,6 +675,7 @@ h5.back-shadow {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: 100%, 100%;
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 .back-cozinha{
     width: 100%;
@@ -678,6 +685,7 @@ h5.back-shadow {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: 100%, 100%;
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 .back-tv{
     width: 100%;
@@ -687,6 +695,7 @@ h5.back-shadow {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: 100%, 100%;
+    box-shadow: 3px 3px 3px #E8BB7B;
 }
 .maps-forms{
     width: 100%;
