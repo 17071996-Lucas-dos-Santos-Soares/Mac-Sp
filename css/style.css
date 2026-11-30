@@ -251,7 +251,7 @@ header .menu-mobile nav a:hover {
 }
 
 header .menu-mobile.abrir{
-    width: 90%;
+    width: 74%;
     height: 80vh;
     border-radius: 10px;
 }
